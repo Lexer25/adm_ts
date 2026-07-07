@@ -2,14 +2,6 @@
 // MODPATH/about/init.php
 defined('TS_VERSION') OR define('TS_VERSION', '2.0.0');
 
-Route::set('default', '(<controller>(/<action>(/<id>)))')
-	->defaults(array(
-		'controller' => 'dashboard',
-		'action'     => 'index',
-	));
-	
-	
-
 	// Основной маршрут
 Route::set('ts', 'ts(/<action>(/<id>))')
     ->defaults(array(
