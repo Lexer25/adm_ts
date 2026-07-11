@@ -14,7 +14,7 @@ Kohana::$config->load('adm')
         'title' => 'ТС',
         'url' => '/ts',
         'icon' => 'fa-truck',
-        'order' => 200,
+        'order' => 5,
         'disabled' => false, 
         // 'children' => array(
             // 'types' => array(
