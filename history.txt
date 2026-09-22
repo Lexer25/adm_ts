@@ -1,0 +1,5 @@
+history ts modules
+Вер. 2.0.1
+22.09.2026
+[*]
+ДОбавлены файлы alert_line.php и AlertState.php. Без них модуль "падал".

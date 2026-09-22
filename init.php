@@ -1,6 +1,6 @@
 <?php
 // MODPATH/about/init.php
-defined('TS_VERSION') OR define('TS_VERSION', '2.0.0');
+defined('TS_VERSION') OR define('TS_VERSION', '2.0.1');
 
 	// Основной маршрут
 Route::set('ts', 'ts(/<action>(/<id>))')
